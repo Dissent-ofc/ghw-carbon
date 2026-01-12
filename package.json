@@ -1,0 +1,21 @@
+{
+  "name": "green-cloud-monitor",
+  "version": "1.0.0",
+  "description": "Carbon-Aware Dashboard for Sustainable Computing",
+  "main": "app.js",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "live-server --port=8000"
+  },
+  "keywords": [
+    "carbon-aware",
+    "sustainability",
+    "green-computing",
+    "electricity-maps",
+    "carbon-intensity"
+  ],
+  "author": "Green-Cloud Monitor",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
